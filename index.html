@@ -3,55 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Mamoun</title>
+<title>Happy Birthday, Mamoun!</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:#75465b;background:linear-gradient(145deg,#fff0f5,#ffe0eb,#fff7fa);display:flex;align-items:center;justify-content:center;padding:24px 14px}
-.card{width:min(100%,560px);background:#fffafc;border:2px solid #f5c5d6;border-radius:28px;padding:28px 22px;text-align:center;box-shadow:0 14px 40px #b86b8730}
-.decor{font-size:24px;letter-spacing:7px}
-h1{font-size:clamp(38px,11vw,66px);letter-spacing:4px;color:#d45f8c;margin:12px 0}
-.bear{font-size:66px;margin:4px}
-.sub{font-size:18px;color:#9b6078;margin:8px 0 20px}
-.envelope-button{border:0;background:transparent;padding:8px;cursor:pointer;color:#75465b;font:inherit}
-.envelope{position:relative;width:190px;height:122px;margin:8px auto 10px;background:#f4a9c3;border-radius:8px;box-shadow:0 8px 18px #b86b8730;overflow:hidden}
-.envelope:before{content:"";position:absolute;inset:0;background:#f8c3d5;clip-path:polygon(0 0,100% 0,50% 57%)}
-.envelope:after{content:"";position:absolute;inset:0;background:#e98bad;clip-path:polygon(0 100%,50% 48%,100% 100%)}
-.heart{position:absolute;z-index:2;left:50%;top:48%;transform:translate(-50%,-50%);font-size:30px}
-.tap{font-size:15px;color:#9b6078;margin:8px 0 18px}
-.message{display:none;text-align:left;line-height:1.8;background:#fff0f5;border-radius:18px;padding:20px;margin:18px 0 10px;color:#75465b}
-.message.show{display:block}
-.music{margin-top:24px;padding-top:18px;border-top:1px solid #f3cada}
-.music p{font-size:15px}
+body{margin:0;min-height:100vh;padding:22px 14px;display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#75465b;background:radial-gradient(circle at top left,#fff,#fff0f6 48%,#fbd7e5)}
+.card{width:min(100%,570px);padding:28px 20px;text-align:center;background:#fffafd;border:2px solid #f4c5d7;border-radius:30px;box-shadow:0 16px 42px #a94f7424;overflow:hidden}
+.decor{font-size:22px;letter-spacing:7px;color:#d77b9d}
+h1{font-size:clamp(40px,11vw,68px);letter-spacing:4px;color:#d45f8c;margin:10px 0 2px}
+.subtitle{font-size:17px;color:#9b6078;margin:8px 0 10px}
+.bear{font-size:76px;display:inline-block;animation:bob 1.7s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+.envelope-button,.gift-button{border:0;background:transparent;padding:7px;cursor:pointer;color:inherit;font:inherit}
+.envelope{position:relative;width:190px;height:122px;margin:12px auto 8px;background:#f2a4bf;border-radius:8px;box-shadow:0 8px 18px #b86b8730;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:#f8c5d7;clip-path:polygon(0 0,100% 0,50% 58%);z-index:1}
+.envelope:after{content:"";position:absolute;inset:0;background:#e98bad;clip-path:polygon(0 100%,50% 48%,100% 100%);z-index:2}
+.heart{position:absolute;z-index:3;left:50%;top:48%;transform:translate(-50%,-50%);font-size:30px}
+.tap,.gift-label{font-size:15px;color:#9b6078;margin:6px 0 14px}
+.message,.gift-note{display:none;text-align:left;line-height:1.8;background:#fff0f5;border:1px solid #f5d1df;border-radius:18px;padding:18px;margin:12px 0;color:#75465b}
+.message.show,.gift-note.show{display:block;animation:appear .35s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.gift{font-size:62px;display:inline-block;animation:giftWiggle 2s ease-in-out infinite}
+@keyframes giftWiggle{0%,80%,100%{transform:rotate(0) translateY(0)}85%{transform:rotate(-9deg) translateY(-4px)}90%{transform:rotate(9deg)}95%{transform:rotate(-5deg)}}
+.music{margin-top:20px;padding-top:18px;border-top:1px solid #f3cada}
+.music p{font-size:15px;line-height:1.5}
 iframe{width:100%;max-width:420px;height:180px;border:0;border-radius:14px}
-.small{font-size:13px;color:#a6788b}
+.small{font-size:12px!important;color:#a6788b}
 </style>
 </head>
 <body>
 <main class="card">
-  <div class="decor">🎀 🌷 ♡ 🌷 🎀</div>
-  <div class="bear">🧸</div>
-  <h1>MAMOUN</h1>
-  <div class="sub">A little birthday surprise just for you ✨</div>
-
-  <button class="envelope-button" onclick="document.getElementById('message').classList.toggle('show')" aria-label="Open birthday message">
-    <div class="envelope"><span class="heart">💗</span></div>
-    <div class="tap">💌 Tap the envelope to open your surprise</div>
-  </button>
-
-  <section class="message" id="message">
-    <strong>Happy Birthday, Mamoun! 🎂💗</strong><br><br>
-    I hope this little surprise brings a smile to your face. May your days always be filled with laughter, beautiful memories and endless reasons to be happy. Never stop dreaming and always keep being you. You deserve all the beautiful things life has to offer.<br><br>
-    A little gift to remember this day. 🎀🌷<br><br>
-    — Zahra ♡
-  </section>
-
-  <div class="music">
-    <div class="decor">🎶 💗 🎶</div>
-    <p><strong>Our birthday song</strong><br>Anniversaire — Eva</p>
-    <iframe src="https://www.youtube-nocookie.com/embed/aTTS6hafHHw?playsinline=1&rel=0" title="Anniversaire - Eva" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    <p class="small">If the song doesn't start automatically, press Play.</p>
-  </div>
-  <div class="decor">♡ 🎂 ♡</div>
+<div class="decor">🎀 ✧ 🌷 ♡ 🌷 ✧ 🎀</div>
+<div class="bear">🧸</div>
+<h1>MAMOUN</h1>
+<div class="subtitle">A little birthday surprise just for you ✨</div>
+<button class="envelope-button" onclick="togglePanel('message')" aria-label="Open birthday envelope">
+<div class="envelope"><span class="heart">💗</span></div>
+<div class="tap">💌 Tap the envelope to open your message</div>
+</button>
+<section class="message" id="message">
+<strong>Happy Birthday, Mamoun! 🎂💗</strong><br><br>
+I hope this little surprise brings a smile to your face. May your days always be filled with laughter, beautiful memories and endless reasons to be happy. Never stop dreaming and always keep being you. You deserve all the beautiful things life has to offer.<br><br>
+A little gift to remember this day. 🎀🌷<br><br>
+— Zahra ♡
+</section>
+<button class="gift-button" onclick="togglePanel('gift-note')" aria-label="Open the little gift">
+<div class="gift">🎁</div>
+<div class="gift-label">A little gift for you — tap to open</div>
+</button>
+<section class="gift-note" id="gift-note">A little bundle of happiness, good memories and wishes for an amazing year ahead. You deserve the very best! 🎀</section>
+<div class="music">
+<div class="decor">🎶 💗 🎶</div>
+<p><strong>Our birthday song</strong><br>Anniversaire — Eva</p>
+<iframe src="https://www.youtube-nocookie.com/embed/aTTS6hafHHw?playsinline=1&rel=0" title="Anniversaire - Eva" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<p class="small">If the song doesn't start automatically, press Play.</p>
+</div>
+<div class="decor">♡ 🎂 ♡</div>
 </main>
+<script>
+function togglePanel(id){document.getElementById(id).classList.toggle('show')}
+</script>
 </body>
 </html>
