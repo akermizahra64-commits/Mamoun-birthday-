@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mamoun 🎀</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; overflow-x: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #75465b;
+    background: linear-gradient(145deg, #fff0f5, #ffe0eb 55%, #fff7fa);
+    display: flex; align-items: center; justify-content: center;
+    padding: 28px 15px;
+  }
+  .sparkle { position: fixed; color: #e79ab8; opacity: .55; font-size: 22px; animation: float 5s ease-in-out infinite; pointer-events:none; }
+  .s1 {top:8%;left:8%}.s2 {top:17%;right:10%;animation-delay:1s}.s3 {bottom:13%;left:12%;animation-delay:2s}.s4 {bottom:8%;right:9%;animation-delay:1.5s}
+  @keyframes float { 50% { transform: translateY(-13px) rotate(12deg); } }
+  .card {
+    width: min(100%, 570px); text-align: center; padding: 32px 22px 28px;
+    background: rgba(255,255,255,.78); border: 2px solid #f4c5d7;
+    border-radius: 30px; box-shadow: 0 18px 55px rgba(173,94,127,.16);
+    position: relative;
+  }
+  .topline { font: 13px Arial,sans-serif; letter-spacing: 4px; color:#c17b99; text-transform:uppercase; }
+  h1 { margin: 12px 0 4px; color:#c45d88; font: bold clamp(38px, 10vw, 62px) Arial,sans-serif; letter-spacing: 5px; text-shadow: 2px 3px 0 #f9d6e3; }
+  .subtitle { font: italic 18px Georgia,serif; color:#a66b83; }
+  .decor { font-size: 34px; margin: 17px 0 12px; }
+  .bear { font-size: 78px; line-height: 1.15; margin: 8px 0; }
+  .cake { font-size: 45px; margin: 4px 0 12px; }
+  .hint { font: 14px Arial,sans-serif; color:#a8798d; margin: 8px 0 16px; }
+  .envelope-wrap { perspective: 900px; margin: 16px auto 12px; width: min(100%, 340px); }
+  .envelope {
+    border: 0; width:100%; min-height: 150px; cursor:pointer; position:relative;
+    background:#f4b8ce; border-radius: 12px; box-shadow:0 8px 20px #d99bb566;
+    color:#9c4e70; font: bold 18px Arial,sans-serif; padding: 30px 12px;
+    transition: transform .25s;
+  }
+  .envelope:hover { transform: translateY(-3px); }
+  .envelope:before {
+    content:""; position:absolute; left:0; right:0; top:0; margin:auto;
+    width:0;height:0;border-left:calc(min(100vw, 340px) / 2 - 12px) solid transparent;
+    border-right:calc(min(100vw, 340px) / 2 - 12px) solid transparent;
+    border-top:78px solid #e99fbb; transform-origin:top; transition:transform .6s; z-index:2;
+  }
+  .envelope.open:before { transform: rotateX(180deg); }
+  .letter {
+    display:none; text-align:left; background:#fff9fc; border:1px solid #f2c7d8;
+    border-radius:18px; padding:22px 20px; margin:18px auto 8px;
+    line-height:1.75; font: 16px/1.75 Arial,sans-serif; color:#765263;
+    box-shadow: inset 0 0 18px #fbe8ef;
+  }
+  .letter.show { display:block; animation: appear .7s ease; }
+  @keyframes appear { from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:translateY(0)} }
+  .music {
+    margin: 18px auto 0; padding: 14px; background:#fff1f6; border-radius:18px;
+    border:1px solid #f3cada; max-width:390px;
+  }
+  .music-title { font: bold 15px Arial,sans-serif; color:#b45e83; margin-bottom:8px; }
+  .music-note { font: 12px Arial,sans-serif; color:#a8798d; margin-top:8px; }
+  .music iframe { width:100%; height:170px; border:0; border-radius:12px; }
+  .footer { margin-top:20px; color:#bd829a; font: italic 14px Georgia,serif; }
+</style>
+</head>
+<body>
+<div class="sparkle s1">♡</div><div class="sparkle s2">✿</div>
+<div class="sparkle s3">🎀</div><div class="sparkle s4">♡</div>
+<main class="card">
+  <div class="topline">A little birthday surprise</div>
+  <h1>MAMOUN</h1>
+  <div class="subtitle">Today is all about you ✨</div>
+  <div class="decor">🎀 🌷 💗 🌷 🎀</div>
+  <div class="bear">🧸</div>
+  <div class="cake">🎂</div>
+  <div class="hint">A little surprise is waiting for you…</div>
+  <div class="envelope-wrap">
+    <button class="envelope" id="envelope" type="button" onclick="openLetter()">💌 Open your letter</button>
+  </div>
+  <section class="letter" id="letter">
+    <strong>Happy Birthday, Mamoun! 🎂💗</strong><br><br>
+    I hope this little surprise brings a smile to your face. May your days always be filled with laughter, beautiful memories and endless reasons to be happy. Never stop dreaming and always keep being you. You deserve all the beautiful things life has to offer.<br><br>
+    A little gift to remember this day. 🎀🌷<br><br>
+    — Zahra ♡
+  </section>
+  <section class="music">
+    <div class="music-title">🎶 Anniversaire — Eva 🎶</div>
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/aTTS6hafHHw?autoplay=1&playsinline=1&rel=0"
+      title="Anniversaire - Eva"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+    <div class="music-note">If the song doesn't start automatically, press Play.</div>
+  </section>
+  <div class="footer">Made with love & little wishes ♡</div>
+</main>
+<script>
+function openLetter() {
+  document.getElementById('letter').classList.add('show');
+  document.getElementById('envelope').classList.add('open');
+  document.getElementById('envelope').textContent = '💗 Your little letter';
+}
+</script>
+</body>
+</html>
